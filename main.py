@@ -19,6 +19,8 @@ def hide_windows_console_if_double_clicked():
     if sys.platform == "win32":
         try:
             import ctypes
+import utils.transport
+import utils.session
             kernel32 = ctypes.WinDLL("kernel32")
             user32 = ctypes.WinDLL("user32")
             proc_list = (ctypes.c_uint * 1)()
